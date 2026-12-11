@@ -31,6 +31,7 @@ interface PokedexFile {
   standard: Omit<Pokemon, "dexKind">[];
   event: Omit<Pokemon, "dexKind">[];
   basin: Omit<Pokemon, "dexKind">[];
+  dazzling: Omit<Pokemon, "dexKind">[];
 }
 
 async function loadAllPokemon(): Promise<Pokemon[]> {
@@ -40,6 +41,7 @@ async function loadAllPokemon(): Promise<Pokemon[]> {
     ...data.standard.map((p) => ({ ...p, dexKind: "standard" as const })),
     ...data.event.map((p) => ({ ...p, dexKind: "event" as const })),
     ...data.basin.map((p) => ({ ...p, dexKind: "basin" as const })),
+    ...data.dazzling.map((p) => ({ ...p, dexKind: "dazzling" as const })),
   ];
 }
 

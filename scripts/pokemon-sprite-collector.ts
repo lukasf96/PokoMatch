@@ -65,6 +65,7 @@ interface PokedexJson {
   standard: PokedexPokemonRef[];
   event: PokedexPokemonRef[];
   basin: PokedexPokemonRef[];
+  dazzling: PokedexPokemonRef[];
 }
 
 async function ensureSpritesRepo(): Promise<void> {
@@ -196,6 +197,7 @@ async function main(): Promise<void> {
     ...pokedexJson.standard,
     ...pokedexJson.event,
     ...pokedexJson.basin,
+    ...pokedexJson.dazzling,
   ];
   const pokemonToProcess = onlyIds
     ? allPokemon.filter((p) => onlyIds.has(p.id))

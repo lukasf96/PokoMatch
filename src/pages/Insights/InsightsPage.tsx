@@ -2,7 +2,11 @@ import { Box, Container, Grid, Paper, Stack, Typography } from "@mui/material";
 import { useMemo } from "react";
 import { DeferredMount } from "../../components/DeferredMount";
 import { allItems } from "../../services/items";
-import { allPokemon, isBasinDexPokemon } from "../../services/pokemon";
+import {
+  allPokemon,
+  isBasinDexPokemon,
+  isDazzlingDexPokemon,
+} from "../../services/pokemon";
 import type { DexKind, Habitat, Pokemon } from "../../types/types";
 import { favoriteKey } from "../../utils/favorites";
 import { DistributionSection } from "./components/DistributionSection";
@@ -18,6 +22,7 @@ const DEX_KIND_SORT_ORDER: Record<DexKind, number> = {
   standard: 0,
   event: 1,
   basin: 2,
+  dazzling: 3,
 };
 
 function sortByDexOrder(a: Pokemon, b: Pokemon): number {
@@ -149,7 +154,11 @@ export default function InsightsPage() {
       (count, pokemon) => count + (isBasinDexPokemon(pokemon) ? 1 : 0),
       0,
     );
-    return { standardCount, eventCount, basinCount };
+    const dazzlingCount = allPokemon.reduce(
+      (count, pokemon) => count + (isDazzlingDexPokemon(pokemon) ? 1 : 0),
+      0,
+    );
+    return { standardCount, eventCount, basinCount, dazzlingCount };
   }, []);
 
   const uniqueFavoritesCount = useMemo(() => {
@@ -204,7 +213,7 @@ export default function InsightsPage() {
             <StatCard
               label="Total Pokémon"
               value={`${allPokemon.length}`}
-              subvalue={`Standard: ${dexKindCounts.standardCount} • Event: ${dexKindCounts.eventCount} • Basin: ${dexKindCounts.basinCount}`}
+              subvalue={`Standard: ${dexKindCounts.standardCount} • Event: ${dexKindCounts.eventCount} • Basin: ${dexKindCounts.basinCount} • Dazzling: ${dexKindCounts.dazzlingCount}`}
             />
           </Grid>
           <Grid size={{ xs: 12, sm: 6, md: 3 }}>

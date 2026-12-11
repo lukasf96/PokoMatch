@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-18T19:19:43.726Z",
+  "generatedAt": "2026-12-11T20:12:41.317Z",
   "standard": [
     {
       "id": "001",
@@ -6520,6 +6520,26 @@
         "fr": "Pomdorochi"
       },
       "evolutionLinePeerIds": ["e010", "e011", "e012", "e013"]
+    },
+    {
+      "id": "e015",
+      "dexNumber": "015",
+      "name": "Delibird",
+      "specialties": ["Storage"],
+      "idealHabitat": "Cool",
+      "favorites": [
+        "Lots of water",
+        "Nice breezes",
+        "Shiny stuff",
+        "Looks like food",
+        "Group Activities"
+      ],
+      "favoriteFlavor": "Sour flavors",
+      "localizedNames": {
+        "de": "Botogel",
+        "fr": "Cadoizo"
+      },
+      "evolutionLinePeerIds": []
     }
   ],
   "basin": [
@@ -7562,6 +7582,408 @@
         "fr": "Manaphy"
       },
       "evolutionLinePeerIds": ["b049"]
+    }
+  ],
+  "dazzling": [
+    {
+      "id": "d001",
+      "dexNumber": "001",
+      "name": "Caterpie",
+      "specialties": ["Litter"],
+      "idealHabitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Watching stuff",
+        "Lots of dirt",
+        "Looks like food"
+      ],
+      "favoriteFlavor": "Dry flavors",
+      "localizedNames": {
+        "de": "Raupy",
+        "fr": "Chenipan"
+      },
+      "evolutionLinePeerIds": ["d002", "d003"]
+    },
+    {
+      "id": "d002",
+      "dexNumber": "002",
+      "name": "Metapod",
+      "specialties": ["Litter"],
+      "idealHabitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Watching stuff",
+        "Wobbly stuff",
+        "Blocky stuff"
+      ],
+      "favoriteFlavor": "Bitter flavors",
+      "localizedNames": {
+        "de": "Safcon",
+        "fr": "Chrysacier"
+      },
+      "evolutionLinePeerIds": ["d001", "d003"]
+    },
+    {
+      "id": "d003",
+      "dexNumber": "003",
+      "name": "Butterfree",
+      "specialties": ["Litter"],
+      "idealHabitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Pretty flowers",
+        "Cute stuff",
+        "Colorful stuff"
+      ],
+      "favoriteFlavor": "Sour flavors",
+      "localizedNames": {
+        "de": "Smettbo",
+        "fr": "Papilusion"
+      },
+      "evolutionLinePeerIds": ["d001", "d002"]
+    },
+    {
+      "id": "d004",
+      "dexNumber": "004",
+      "name": "Doduo",
+      "specialties": ["Search"],
+      "idealHabitat": "Warm",
+      "favorites": [
+        "Soft stuff",
+        "Nice breezes",
+        "Group Activities",
+        "Round stuff",
+        "Rides"
+      ],
+      "favoriteFlavor": "Sour flavors",
+      "localizedNames": {
+        "de": "Dodu",
+        "fr": "Doduo"
+      },
+      "evolutionLinePeerIds": ["d005"]
+    },
+    {
+      "id": "d005",
+      "dexNumber": "005",
+      "name": "Dodrio",
+      "specialties": ["Search", "Fly"],
+      "idealHabitat": "Warm",
+      "favorites": [
+        "Soft stuff",
+        "Nice breezes",
+        "Group Activities",
+        "Round stuff",
+        "Gatherings"
+      ],
+      "favoriteFlavor": "Spicy flavors",
+      "localizedNames": {
+        "de": "Dodri",
+        "fr": "Dodrio"
+      },
+      "evolutionLinePeerIds": ["d004"]
+    },
+    {
+      "id": "d006",
+      "dexNumber": "006",
+      "name": "Snubbull",
+      "specialties": ["Search"],
+      "idealHabitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Colorful stuff",
+        "Fabric",
+        "Containers",
+        "Play spaces"
+      ],
+      "favoriteFlavor": "Spicy flavors",
+      "localizedNames": {
+        "de": "Snubbull",
+        "fr": "Snubbull"
+      },
+      "evolutionLinePeerIds": ["d007"]
+    },
+    {
+      "id": "d007",
+      "dexNumber": "007",
+      "name": "Granbull",
+      "specialties": ["Search", "Crush"],
+      "idealHabitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Colorful stuff",
+        "Fabric",
+        "Containers",
+        "Looks like food"
+      ],
+      "favoriteFlavor": "Spicy flavors",
+      "localizedNames": {
+        "de": "Granbull",
+        "fr": "Granbull"
+      },
+      "evolutionLinePeerIds": ["d006"]
+    },
+    {
+      "id": "d008",
+      "dexNumber": "008",
+      "name": "Skitty",
+      "specialties": ["Hype"],
+      "idealHabitat": "Bright",
+      "favorites": [
+        "Soft stuff",
+        "Cute stuff",
+        "Wobbly stuff",
+        "Spinning stuff",
+        "Noisy stuff"
+      ],
+      "favoriteFlavor": "Sour flavors",
+      "localizedNames": {
+        "de": "Eneco",
+        "fr": "Skitty"
+      },
+      "evolutionLinePeerIds": ["d009"]
+    },
+    {
+      "id": "d009",
+      "dexNumber": "009",
+      "name": "Delcatty",
+      "specialties": ["Hype", "Search"],
+      "idealHabitat": "Bright",
+      "favorites": [
+        "Soft stuff",
+        "Cute stuff",
+        "Cleanliness",
+        "Looks like food",
+        "Watching stuff"
+      ],
+      "favoriteFlavor": "Dry flavors",
+      "localizedNames": {
+        "de": "Enekoro",
+        "fr": "Delcatty"
+      },
+      "evolutionLinePeerIds": ["d008"]
+    },
+    {
+      "id": "d010",
+      "dexNumber": "010",
+      "name": "Turtwig",
+      "specialties": ["Grow"],
+      "idealHabitat": "Humid",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Lots of dirt",
+        "Lots of water",
+        "Stone stuff"
+      ],
+      "favoriteFlavor": "Dry flavors",
+      "localizedNames": {
+        "de": "Chelast",
+        "fr": "Tortipouss"
+      },
+      "evolutionLinePeerIds": ["d011", "d012"]
+    },
+    {
+      "id": "d011",
+      "dexNumber": "011",
+      "name": "Grotle",
+      "specialties": ["Grow", "Crush"],
+      "idealHabitat": "Humid",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Lots of dirt",
+        "Lots of water",
+        "Stone stuff"
+      ],
+      "favoriteFlavor": "Bitter flavors",
+      "localizedNames": {
+        "de": "Chelcarain",
+        "fr": "Boskara"
+      },
+      "evolutionLinePeerIds": ["d010", "d012"]
+    },
+    {
+      "id": "d012",
+      "dexNumber": "012",
+      "name": "Torterra",
+      "specialties": ["Grow", "Bulldoze"],
+      "idealHabitat": "Humid",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Lots of dirt",
+        "Lots of water",
+        "Construction"
+      ],
+      "favoriteFlavor": "Dry flavors",
+      "localizedNames": {
+        "de": "Chelterrar",
+        "fr": "Torterra"
+      },
+      "evolutionLinePeerIds": ["d010", "d011"]
+    },
+    {
+      "id": "d013",
+      "dexNumber": "013",
+      "name": "Petilil",
+      "specialties": ["Grow"],
+      "idealHabitat": "Humid",
+      "favorites": [
+        "Lots of nature",
+        "Pretty flowers",
+        "Lots of dirt",
+        "Lots of water",
+        "Round stuff"
+      ],
+      "favoriteFlavor": "Sweet flavors",
+      "localizedNames": {
+        "de": "Lilminip",
+        "fr": "Chlorobule"
+      },
+      "evolutionLinePeerIds": ["d014"]
+    },
+    {
+      "id": "d014",
+      "dexNumber": "014",
+      "name": "Lilligant",
+      "specialties": ["Grow", "Trade"],
+      "idealHabitat": "Humid",
+      "favorites": [
+        "Lots of nature",
+        "Pretty flowers",
+        "Lots of dirt",
+        "Luxury",
+        "Cleanliness"
+      ],
+      "favoriteFlavor": "Sour flavors",
+      "localizedNames": {
+        "de": "Dressella",
+        "fr": "Fragilady"
+      },
+      "evolutionLinePeerIds": ["d013"]
+    },
+    {
+      "id": "d015",
+      "dexNumber": "015",
+      "name": "Fennekin",
+      "specialties": ["Burn"],
+      "idealHabitat": "Warm",
+      "favorites": [
+        "Lots of fire",
+        "Cute stuff",
+        "Slender objects",
+        "Wooden stuff",
+        "Play spaces"
+      ],
+      "favoriteFlavor": "Sweet flavors",
+      "localizedNames": {
+        "de": "Fynx",
+        "fr": "Feunnec"
+      },
+      "evolutionLinePeerIds": ["d016", "d017"]
+    },
+    {
+      "id": "d016",
+      "dexNumber": "016",
+      "name": "Braixen",
+      "specialties": ["Burn", "Trade"],
+      "idealHabitat": "Warm",
+      "favorites": [
+        "Lots of fire",
+        "Strange stuff",
+        "Slender objects",
+        "Wooden stuff",
+        "Containers"
+      ],
+      "favoriteFlavor": "Spicy flavors",
+      "localizedNames": {
+        "de": "Rutena",
+        "fr": "Roussil"
+      },
+      "evolutionLinePeerIds": ["d015", "d017"]
+    },
+    {
+      "id": "d017",
+      "dexNumber": "017",
+      "name": "Delphox",
+      "specialties": ["Burn", "Gather"],
+      "idealHabitat": "Warm",
+      "favorites": [
+        "Lots of fire",
+        "Strange stuff",
+        "Slender objects",
+        "Wooden stuff",
+        "Complicated stuff"
+      ],
+      "favoriteFlavor": "Bitter flavors",
+      "localizedNames": {
+        "de": "Fennexis",
+        "fr": "Goupelin"
+      },
+      "evolutionLinePeerIds": ["d015", "d016"]
+    },
+    {
+      "id": "d018",
+      "dexNumber": "018",
+      "name": "Milcery",
+      "specialties": ["Litter"],
+      "idealHabitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Soft stuff",
+        "Shiny stuff",
+        "Looks like food",
+        "Glass stuff"
+      ],
+      "favoriteFlavor": "Sweet flavors",
+      "localizedNames": {
+        "de": "Hokumil",
+        "fr": "Crèmy"
+      },
+      "evolutionLinePeerIds": ["d019"]
+    },
+    {
+      "id": "d019",
+      "dexNumber": "019",
+      "name": "Alcremie",
+      "specialties": ["Trendsetting"],
+      "idealHabitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Luxury",
+        "Group Activities",
+        "Shiny stuff",
+        "Symbols"
+      ],
+      "favoriteFlavor": "Sweet flavors",
+      "localizedNames": {
+        "de": "Pokusan",
+        "fr": "Charmilly"
+      },
+      "evolutionLinePeerIds": ["d018"]
+    },
+    {
+      "id": "d020",
+      "dexNumber": "020",
+      "name": "Cresselia",
+      "specialties": ["Gather", "Hype"],
+      "idealHabitat": "Dark",
+      "favorites": [
+        "Strange stuff",
+        "Shiny stuff",
+        "Glass stuff",
+        "Letters and words",
+        "Symbols"
+      ],
+      "favoriteFlavor": "Dry flavors",
+      "localizedNames": {
+        "de": "Cresselia",
+        "fr": "Cresselia"
+      },
+      "evolutionLinePeerIds": []
     }
   ]
 }

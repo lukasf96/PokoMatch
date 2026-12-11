@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-18T19:19:47.434Z",
+  "generatedAt": "2026-12-11T20:12:52.028Z",
   "items": [
     {
       "id": "honey",
@@ -839,6 +839,20 @@
       "name": "Syrupy Apple",
       "category": "Food",
       "tag": "Food",
+      "favoriteCategories": []
+    },
+    {
+      "id": "sweet-decorated-toast",
+      "name": "Sweet decorated toast",
+      "category": "Food",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "party-cake",
+      "name": "Party cake",
+      "category": "Food",
+      "tag": "",
       "favoriteCategories": []
     },
     {
@@ -2209,6 +2223,104 @@
       "category": "Furniture",
       "tag": "",
       "favoriteCategories": []
+    },
+    {
+      "id": "industrial-shelf",
+      "name": "Industrial shelf",
+      "category": "Furniture",
+      "tag": "",
+      "favoriteCategories": ["Blocky stuff", "Metal stuff"]
+    },
+    {
+      "id": "simple-curtain-rod",
+      "name": "Simple curtain (rod)",
+      "category": "Furniture",
+      "tag": "",
+      "favoriteCategories": ["Fabric", "Soft stuff"]
+    },
+    {
+      "id": "accessory-case",
+      "name": "Accessory case",
+      "category": "Furniture",
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Containers",
+        "Cute stuff",
+        "Luxury"
+      ]
+    },
+    {
+      "id": "sweet-table",
+      "name": "Sweet table",
+      "category": "Furniture",
+      "tag": "Toy",
+      "favoriteCategories": ["Cute stuff", "Looks like food", "Round stuff"]
+    },
+    {
+      "id": "wall-mounted-shelf",
+      "name": "Wall-mounted shelf",
+      "category": "Furniture",
+      "tag": "",
+      "favoriteCategories": ["Blocky stuff", "Wooden stuff"]
+    },
+    {
+      "id": "accessory-display",
+      "name": "Accessory display",
+      "category": "Furniture",
+      "tag": "",
+      "favoriteCategories": ["Blocky stuff", "Metal stuff"]
+    },
+    {
+      "id": "sweet-seat",
+      "name": "Sweet seat",
+      "category": "Furniture",
+      "tag": "Relaxation",
+      "favoriteCategories": [
+        "Cute stuff",
+        "Looks like food",
+        "Round stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "id": "sweet-sofa",
+      "name": "Sweet sofa",
+      "category": "Furniture",
+      "tag": "Relaxation",
+      "favoriteCategories": [
+        "Cute stuff",
+        "Group Activities",
+        "Looks like food",
+        "Soft stuff"
+      ]
+    },
+    {
+      "id": "futon",
+      "name": "Futon",
+      "category": "Furniture",
+      "tag": "Relaxation",
+      "favoriteCategories": ["Blocky stuff", "Fabric"]
+    },
+    {
+      "id": "sweet-bed",
+      "name": "Sweet bed",
+      "category": "Furniture",
+      "tag": "Relaxation",
+      "favoriteCategories": [
+        "Cute stuff",
+        "Group Activities",
+        "Looks like food",
+        "Round stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "id": "fitting-room",
+      "name": "Fitting room",
+      "category": "Furniture",
+      "tag": "Decoration",
+      "favoriteCategories": ["Fabric", "Slender objects", "Strange stuff"]
     },
     {
       "id": "wooden-plate",
@@ -4560,6 +4672,284 @@
       ]
     },
     {
+      "id": "torterra-bonsai",
+      "name": "Torterra Bonsai",
+      "category": "Misc.",
+      "tag": "Decoration",
+      "favoriteCategories": [
+        "Lots of fire",
+        "Lots of nature",
+        "Lots of water",
+        "Pretty flowers",
+        "Stone stuff"
+      ]
+    },
+    {
+      "id": "wall-photo-display",
+      "name": "Wall photo display",
+      "category": "Misc.",
+      "tag": "",
+      "favoriteCategories": ["Group Activities"]
+    },
+    {
+      "id": "shirt-stack",
+      "name": "Shirt stack",
+      "category": "Misc.",
+      "tag": "Decoration",
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Cleanliness",
+        "Cute stuff",
+        "Fabric"
+      ]
+    },
+    {
+      "id": "clothing-rack",
+      "name": "Clothing rack",
+      "category": "Misc.",
+      "tag": "Decoration",
+      "favoriteCategories": ["Fabric"]
+    },
+    {
+      "id": "huge-wall-monitor",
+      "name": "Huge wall monitor",
+      "category": "Misc.",
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Glass stuff",
+        "Group Activities",
+        "Watching stuff"
+      ]
+    },
+    {
+      "id": "tall-wall-monitor",
+      "name": "Tall wall monitor",
+      "category": "Misc.",
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Glass stuff",
+        "Group Activities",
+        "Watching stuff"
+      ]
+    },
+    {
+      "id": "retro-television",
+      "name": "Retro television",
+      "category": "Misc.",
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Glass stuff",
+        "Group Activities",
+        "Watching stuff"
+      ]
+    },
+    {
+      "id": "squeezy-horn",
+      "name": "Squeezy horn",
+      "category": "Misc.",
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Noisy stuff",
+        "Play spaces",
+        "Slender objects"
+      ]
+    },
+    {
+      "id": "soft-dice",
+      "name": "Soft dice",
+      "category": "Misc.",
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Fabric",
+        "Play spaces",
+        "Soft stuff"
+      ]
+    },
+    {
+      "id": "poke-toy",
+      "name": "Poke Toy",
+      "category": "Misc.",
+      "tag": "Toy",
+      "favoriteCategories": ["Cute stuff", "Fabric", "Slender objects"]
+    },
+    {
+      "id": "toy-train-set",
+      "name": "Toy train set",
+      "category": "Misc.",
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Group Activities",
+        "Play spaces",
+        "Slender objects"
+      ]
+    },
+    {
+      "id": "grand-piano",
+      "name": "Grand piano",
+      "category": "Misc.",
+      "tag": "Toy",
+      "favoriteCategories": ["Luxury", "Noisy stuff", "Play spaces"]
+    },
+    {
+      "id": "balloon-art",
+      "name": "Balloon art",
+      "category": "Misc.",
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Cute stuff",
+        "Group Activities",
+        "Play spaces",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "id": "magic-box",
+      "name": "Magic box",
+      "category": "Misc.",
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Group Activities",
+        "Lots of fire",
+        "Strange stuff"
+      ]
+    },
+    {
+      "id": "smoke-machine",
+      "name": "Smoke machine",
+      "category": "Misc.",
+      "tag": "Toy",
+      "favoriteCategories": ["Lots of fire", "Strange stuff"]
+    },
+    {
+      "id": "poliwag-incense",
+      "name": "Poliwag incense",
+      "category": "Misc.",
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Lots of water",
+        "Metal stuff",
+        "Round stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "id": "dippy-cramorant",
+      "name": "Dippy Cramorant",
+      "category": "Misc.",
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Glass stuff",
+        "Lots of water",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "id": "paper-chain-wall-decoration",
+      "name": "Paper-chain wall decoration",
+      "category": "Misc.",
+      "tag": "Decoration",
+      "favoriteCategories": ["Soft stuff"]
+    },
+    {
+      "id": "school-handbag",
+      "name": "School handbag",
+      "category": "Misc.",
+      "tag": "Decoration",
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Containers",
+        "Fabric",
+        "Group Activities"
+      ]
+    },
+    {
+      "id": "butterfree-doll",
+      "name": "Butterfree doll",
+      "category": "Misc.",
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "id": "special-platter",
+      "name": "Special platter",
+      "category": "Misc.",
+      "tag": "",
+      "favoriteCategories": ["Looks like food", "Luxury"]
+    },
+    {
+      "id": "decorated-tree",
+      "name": "Decorated tree",
+      "category": "Misc.",
+      "tag": "",
+      "favoriteCategories": ["Glass stuff", "Luxury", "Shiny stuff"]
+    },
+    {
+      "id": "presents",
+      "name": "Presents",
+      "category": "Misc.",
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Containers",
+        "Luxury",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "id": "jukebox",
+      "name": "Jukebox",
+      "category": "Misc.",
+      "tag": "",
+      "favoriteCategories": ["Containers", "Group Activities", "Noisy stuff"]
+    },
+    {
+      "id": "stocking",
+      "name": "Stocking",
+      "category": "Misc.",
+      "tag": "",
+      "favoriteCategories": [
+        "Containers",
+        "Lots of dirt",
+        "Slender objects",
+        "Soft stuff"
+      ]
+    },
+    {
+      "id": "delibird-clock",
+      "name": "Delibird clock",
+      "category": "Misc.",
+      "tag": "",
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Noisy stuff",
+        "Slender objects",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "id": "festive-wall-decoration",
+      "name": "Festive wall decoration",
+      "category": "Misc.",
+      "tag": "",
+      "favoriteCategories": ["Cute stuff", "Watching stuff"]
+    },
+    {
       "id": "campfire",
       "name": "Campfire",
       "category": "Outdoor",
@@ -5488,6 +5878,90 @@
         "Ocean vibes",
         "Play spaces",
         "Wobbly stuff"
+      ]
+    },
+    {
+      "id": "log-seesaw",
+      "name": "Log seesaw",
+      "category": "Outdoor",
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Group Activities",
+        "Rides",
+        "Slender objects",
+        "Wobbly stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "id": "snapshot-stage-a",
+      "name": "Snapshot stage A",
+      "category": "Outdoor",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "snapshot-stage-b",
+      "name": "Snapshot stage B",
+      "category": "Outdoor",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "super-spectacular-balloons",
+      "name": "Super spectacular balloons",
+      "category": "Outdoor",
+      "tag": "Toy",
+      "favoriteCategories": ["Group Activities", "Soft stuff", "Watching stuff"]
+    },
+    {
+      "id": "big-photo-cutout-board",
+      "name": "Big photo cutout board",
+      "category": "Outdoor",
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Group Activities",
+        "Slender objects",
+        "Watching stuff"
+      ]
+    },
+    {
+      "id": "luminous-heart",
+      "name": "Luminous heart",
+      "category": "Outdoor",
+      "tag": "Toy",
+      "favoriteCategories": ["Glass stuff", "Luxury"]
+    },
+    {
+      "id": "ornamental-stantler",
+      "name": "Ornamental stantler",
+      "category": "Outdoor",
+      "tag": "",
+      "favoriteCategories": ["Glass stuff", "Play spaces", "Watching stuff"]
+    },
+    {
+      "id": "sleigh",
+      "name": "Sleigh",
+      "category": "Outdoor",
+      "tag": "",
+      "favoriteCategories": [
+        "Cute stuff",
+        "Group Activities",
+        "Play spaces",
+        "Rides",
+        "Watching stuff"
+      ]
+    },
+    {
+      "id": "countdown-fireworks-launcher",
+      "name": "Countdown fireworks launcher",
+      "category": "Outdoor",
+      "tag": "",
+      "favoriteCategories": [
+        "Metal stuff",
+        "Noisy stuff",
+        "Spinning stuff",
+        "Strange stuff"
       ]
     },
     {
@@ -6454,6 +6928,34 @@
       ]
     },
     {
+      "id": "sweet-light",
+      "name": "Sweet light",
+      "category": "Utilities",
+      "tag": "Decoration",
+      "favoriteCategories": ["Glass stuff", "Looks like food"]
+    },
+    {
+      "id": "studio-light-lamp",
+      "name": "Studio light (lamp)",
+      "category": "Utilities",
+      "tag": "Decoration",
+      "favoriteCategories": ["Blocky stuff", "Glass stuff", "Metal stuff"]
+    },
+    {
+      "id": "studio-light-pole",
+      "name": "Studio light (pole)",
+      "category": "Utilities",
+      "tag": "",
+      "favoriteCategories": ["Metal stuff", "Slender objects"]
+    },
+    {
+      "id": "studio-light-tripod",
+      "name": "Studio light (tripod)",
+      "category": "Utilities",
+      "tag": "",
+      "favoriteCategories": ["Metal stuff"]
+    },
+    {
       "id": "leppa-seeds",
       "name": "Leppa Seeds",
       "category": "Nature",
@@ -6962,7 +7464,7 @@
       "name": "Stone fragments",
       "category": "Nature",
       "tag": "",
-      "favoriteCategories": ["Wooden stuff"]
+      "favoriteCategories": []
     },
     {
       "id": "worn-lumber",
@@ -8323,6 +8825,48 @@
       "favoriteCategories": []
     },
     {
+      "id": "lovely-flower-seeds",
+      "name": "Lovely flower seeds",
+      "category": "Nature",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "lovely-flowers",
+      "name": "Lovely flowers",
+      "category": "Nature",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "lovely-flowers-pink",
+      "name": "Lovely flowers (pink)",
+      "category": "Nature",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "lovely-flowers-white",
+      "name": "Lovely flowers (white)",
+      "category": "Nature",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "lovely-flowers-blue",
+      "name": "Lovely flowers (blue)",
+      "category": "Nature",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "lovely-flowers-purple",
+      "name": "Lovely flowers (purple)",
+      "category": "Nature",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
       "id": "wooden-steps",
       "name": "Wooden steps",
       "category": "Buildings",
@@ -9490,6 +10034,41 @@
       "category": "Buildings",
       "tag": "",
       "favoriteCategories": []
+    },
+    {
+      "id": "big-curtain-left",
+      "name": "Big curtain (left)",
+      "category": "Buildings",
+      "tag": "",
+      "favoriteCategories": ["Fabric", "Soft stuff"]
+    },
+    {
+      "id": "big-curtain-right",
+      "name": "Big curtain (right)",
+      "category": "Buildings",
+      "tag": "",
+      "favoriteCategories": ["Fabric", "Soft stuff"]
+    },
+    {
+      "id": "big-curtain-rod",
+      "name": "Big curtain (rod)",
+      "category": "Buildings",
+      "tag": "",
+      "favoriteCategories": ["Fabric", "Soft stuff"]
+    },
+    {
+      "id": "partition",
+      "name": "Partition",
+      "category": "Buildings",
+      "tag": "",
+      "favoriteCategories": ["Blocky stuff", "Slender objects", "Wooden stuff"]
+    },
+    {
+      "id": "partition-shelves",
+      "name": "Partition shelves",
+      "category": "Buildings",
+      "tag": "",
+      "favoriteCategories": ["Blocky stuff", "Slender objects", "Wooden stuff"]
     },
     {
       "id": "wooden-wall",
@@ -11109,6 +11688,62 @@
       "favoriteCategories": []
     },
     {
+      "id": "pastel-heart-print",
+      "name": "Pastel heart print",
+      "category": "Blocks",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "heart-print",
+      "name": "Heart print",
+      "category": "Blocks",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "fairy-tale-sky-print",
+      "name": "Fairy-tale sky print",
+      "category": "Blocks",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "neon-pop-print",
+      "name": "Neon pop print",
+      "category": "Blocks",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "sweets-print",
+      "name": "Sweets print",
+      "category": "Blocks",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "liepard-print",
+      "name": "Liepard print",
+      "category": "Blocks",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "team-rocket-print",
+      "name": "Team Rocket print",
+      "category": "Blocks",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "square-ditto-print",
+      "name": "Square Ditto print",
+      "category": "Blocks",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
       "id": "leaf-den-kit",
       "name": "Leaf den kit",
       "category": "Kits",
@@ -11524,6 +12159,20 @@
     {
       "id": "ocean-temple-kit",
       "name": "Ocean temple kit",
+      "category": "Kits",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "confectionery-house-kit",
+      "name": "Confectionery house kit",
+      "category": "Kits",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "fashion-boutique-kit",
+      "name": "Fashion boutique kit",
       "category": "Kits",
       "tag": "",
       "favoriteCategories": []
@@ -14208,6 +14857,678 @@
       "id": "bike-poster",
       "name": "Bike poster",
       "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "pastel-heart-print-wallpaper",
+      "name": "Pastel heart print (wallpaper)",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "heart-print-wallpaper",
+      "name": "Heart print (wallpaper)",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "fairy-tale-sky-print-wallpaper",
+      "name": "Fairy-tale sky print (wallpaper)",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "neon-pop-print-wallpaper",
+      "name": "Neon pop print (wallpaper)",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "sweets-print-wallpaper",
+      "name": "Sweets print (wallpaper)",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "liepard-print-wallpaper",
+      "name": "Liepard print (wallpaper)",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "team-rocket-print-wallpaper",
+      "name": "Team Rocket print (wallpaper)",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "square-ditto-print-wallpaper",
+      "name": "Square Ditto print (wallpaper)",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "large-lost-stylish-relic",
+      "name": "Large lost stylish relic",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "slateport-city",
+      "name": "Slateport City",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "hearthome-city-day",
+      "name": "Hearthome City (Day)",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "contest-hall",
+      "name": "Contest Hall",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "filming-underway-at-pok-star-studios",
+      "name": "Filming Underway at Pokéstar Studios",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "coiffure-clips",
+      "name": "Coiffure Clips",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "heart-sticker",
+      "name": "Heart sticker",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": ["Cute stuff", "Symbols"]
+    },
+    {
+      "id": "star-sticker",
+      "name": "Star sticker",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": ["Symbols"]
+    },
+    {
+      "id": "sparkle-sticker",
+      "name": "Sparkle sticker",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": ["Symbols"]
+    },
+    {
+      "id": "flower-sticker",
+      "name": "Flower sticker",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": ["Pretty flowers", "Symbols"]
+    },
+    {
+      "id": "exclamation-mark-sticker",
+      "name": "Exclamation mark sticker",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": ["Symbols"]
+    },
+    {
+      "id": "question-mark-sticker",
+      "name": "Question mark sticker",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": ["Symbols"]
+    },
+    {
+      "id": "porygon-sticker",
+      "name": "Porygon sticker",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": ["Symbols"]
+    },
+    {
+      "id": "psyduck-sticker",
+      "name": "Psyduck sticker",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": ["Ocean vibes", "Symbols"]
+    },
+    {
+      "id": "slowpoke-sticker",
+      "name": "Slowpoke sticker",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": ["Ocean vibes", "Spooky stuff", "Symbols"]
+    },
+    {
+      "id": "meowth-sticker",
+      "name": "Meowth sticker",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": ["Spooky stuff", "Symbols"]
+    },
+    {
+      "id": "drifloon-sticker",
+      "name": "Drifloon sticker",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": ["Symbols"]
+    },
+    {
+      "id": "pikachu-sticker",
+      "name": "Pikachu sticker",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": ["Symbols"]
+    },
+    {
+      "id": "gengar-sticker",
+      "name": "Gengar sticker",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": ["Spooky stuff", "Symbols"]
+    },
+    {
+      "id": "hyper-beam-sticker",
+      "name": "Hyper Beam sticker",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": ["Symbols"]
+    },
+    {
+      "id": "position-marker",
+      "name": "Position marker",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "position-marker-large",
+      "name": "Position marker (large)",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "familiar-hat-1",
+      "name": "Familiar hat 1",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "familiar-hat-2",
+      "name": "Familiar hat 2",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "red-hat",
+      "name": "Red hat",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "three-strand-hat",
+      "name": "Three-strand hat",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "helmet-with-headlamp",
+      "name": "Helmet with headlamp",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "team-rocket-hat",
+      "name": "Team Rocket hat",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "preschooler-hat",
+      "name": "Preschooler hat",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "sightseer-hat",
+      "name": "Sightseer hat",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "decorative-vacation-glasses",
+      "name": "Decorative vacation glasses",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "pok-mon-center-hat",
+      "name": "Pokémon Center hat",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "top-hat",
+      "name": "Top hat",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "striped-top-hat",
+      "name": "Striped top hat",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "chef-s-special-hat",
+      "name": "Chef's special hat",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "crown",
+      "name": "Crown",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "golden-crown",
+      "name": "Golden crown",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "bonnet",
+      "name": "Bonnet",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "checkered-bonnet",
+      "name": "Checkered Bonnet",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "pikachu-headband",
+      "name": "Pikachu headband",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "vulpix-headband",
+      "name": "Vulpix headband",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "alolan-vulpix-headband",
+      "name": "Alolan Vulpix headband",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "tauros-headband",
+      "name": "Tauros headband",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "tiara",
+      "name": "Tiara",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "golden-tiara",
+      "name": "Golden tiara",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "crescent-headpiece",
+      "name": "Crescent headpiece",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "flower-crown",
+      "name": "Flower crown",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "orange-flower-crown",
+      "name": "Orange flower crown",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "red-flower-crown",
+      "name": "Red flower crown",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "blue-flower-crown",
+      "name": "Blue flower crown",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "purple-flower-crown",
+      "name": "Purple flower crown",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "head-leaf",
+      "name": "Head leaf",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "head-towel",
+      "name": "Head towel",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "mossflower",
+      "name": "Mossflower",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "professor-s-headpiece",
+      "name": "Professor's headpiece",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "dolloped-up-hairpiece",
+      "name": "Dolloped-Up hairpiece",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "ribbon",
+      "name": "Ribbon",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "checkered-ribbon",
+      "name": "Checkered ribbon",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "striped-ribbon",
+      "name": "Striped ribbon",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "sylveon-ribbon",
+      "name": "Sylveon ribbon",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "scientist-glasses",
+      "name": "Scientist glasses",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "goggly-specs",
+      "name": "Goggly specs",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "fake-glasses",
+      "name": "Fake glasses",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "sunglasses",
+      "name": "Sunglasses",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "party-glasses",
+      "name": "Party glasses",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "mysterious-mask",
+      "name": "Mysterious mask",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "wobbuffet-eye-mask",
+      "name": "Wobbuffet eye mask",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "ditto-eye-mask",
+      "name": "Ditto eye mask",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "snorkel-mask",
+      "name": "Snorkel mask",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "necktie",
+      "name": "Necktie",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "striped-necktie",
+      "name": "Striped necktie",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "bow-tie",
+      "name": "Bow tie",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "dotted-bow-tie",
+      "name": "Dotted bow tie",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "jabot",
+      "name": "Jabot",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "checkered-jabot",
+      "name": "Checkered jabot",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "poke-ball-bib",
+      "name": "Poke Ball bib",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "ditto-bib",
+      "name": "Ditto bib",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "id-card-with-lanyard",
+      "name": "ID card with lanyard",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "medal",
+      "name": "Medal",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "gimmighoul-wallet",
+      "name": "Gimmighoul wallet",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "name-tag",
+      "name": "Name tag",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "familiar-backpack",
+      "name": "Familiar backpack",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "team-rocket-bag",
+      "name": "Team Rocket bag",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "substitute-doll-bag",
+      "name": "Substitute-doll bag",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "squirtle-bag",
+      "name": "Squirtle bag",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "trapinch-bag",
+      "name": "Trapinch bag",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "healing-wings",
+      "name": "Healing wings",
+      "category": "Accessories",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "black-wings",
+      "name": "Black wings",
+      "category": "Accessories",
       "tag": "",
       "favoriteCategories": []
     }

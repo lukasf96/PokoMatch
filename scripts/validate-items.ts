@@ -18,6 +18,7 @@ interface PokedexJson {
   standard: PokedexEntry[];
   event: PokedexEntry[];
   basin: PokedexEntry[];
+  dazzling: PokedexEntry[];
 }
 
 interface ValidationIssue {
@@ -54,6 +55,7 @@ async function main(): Promise<void> {
     ...pokedex.standard,
     ...pokedex.event,
     ...pokedex.basin,
+    ...pokedex.dazzling,
   ]) {
     for (const fav of entry.favorites) knownFavorites.add(favoriteKey(fav));
   }

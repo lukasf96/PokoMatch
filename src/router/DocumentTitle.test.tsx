@@ -17,7 +17,7 @@ describe("DocumentTitle", () => {
       "Match Maker | Pokopia Habitat Roommate Planner — PokoMatch",
     ],
     ["/insights", "Insights | Pokopia Habitats, Favorites & Items — PokoMatch"],
-    ["/pokedex", "Pokédex | Standard, Event & Basin Dex for Pokopia — PokoMatch"],
+    ["/pokedex", "Pokédex | Standard, Event, Basin & Dazzling Dex for Pokopia — PokoMatch"],
     [
       "/pokopia-habitat-roommates",
       "Pokopia Habitat & Roommate Compatibility Guide — PokoMatch",

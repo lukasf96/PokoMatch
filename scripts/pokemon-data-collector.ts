@@ -119,6 +119,7 @@ export interface PokedexJson {
   standard: PokemonEntry[];
   event: PokemonEntry[];
   basin: PokemonEntry[];
+  dazzling: PokemonEntry[];
 }
 
 function parseSerebiiList(html: string): ListRow[] {
@@ -600,6 +601,7 @@ async function main(): Promise<void> {
       SEREBII_URLS.availablePokemon,
       SEREBII_URLS.eventPokedex,
       SEREBII_URLS.basinPokedex,
+      SEREBII_URLS.dazzlingPokedex,
       SEREBII_ROBOTS_URL,
     ],
   });
@@ -627,9 +629,18 @@ async function main(): Promise<void> {
     "b",
   );
 
+  const dazzling = await collectSerebiiDex(
+    SEREBII_URLS.dazzlingPokedex,
+    "dazzling",
+    robotsGroup,
+    serebiiConcurrency,
+    "d",
+  );
+
   let standardEnriched = standard;
   let eventEnriched = event;
   let basinEnriched = basin;
+  let dazzlingEnriched = dazzling;
 
   console.error("Enriching localized names via PokéAPI…");
   standardEnriched = await enrichWithLocalizations(
@@ -647,14 +658,21 @@ async function main(): Promise<void> {
     pokeApiCtx,
     pokeApiConcurrency,
   );
+  dazzlingEnriched = await enrichWithLocalizations(
+    dazzlingEnriched,
+    pokeApiCtx,
+    pokeApiConcurrency,
+  );
 
   console.error("Enriching evolution line peers via PokéAPI…");
   const standardCount = standardEnriched.length;
   const eventCount = eventEnriched.length;
+  const basinCount = basinEnriched.length;
   const allEnrichedForEvoPeers = [
     ...standardEnriched,
     ...eventEnriched,
     ...basinEnriched,
+    ...dazzlingEnriched,
   ];
   const allEnrichedWithEvoPeers = await enrichWithEvolutionPeers(
     allEnrichedForEvoPeers,
@@ -666,12 +684,19 @@ async function main(): Promise<void> {
     standardCount,
     standardCount + eventCount,
   );
-  basinEnriched = allEnrichedWithEvoPeers.slice(standardCount + eventCount);
+  basinEnriched = allEnrichedWithEvoPeers.slice(
+    standardCount + eventCount,
+    standardCount + eventCount + basinCount,
+  );
+  dazzlingEnriched = allEnrichedWithEvoPeers.slice(
+    standardCount + eventCount + basinCount,
+  );
 
   canonicalizeFavoriteCasing([
     ...standardEnriched,
     ...eventEnriched,
     ...basinEnriched,
+    ...dazzlingEnriched,
   ]);
 
   const payload: PokedexJson = {
@@ -679,11 +704,12 @@ async function main(): Promise<void> {
     standard: standardEnriched,
     event: eventEnriched,
     basin: basinEnriched,
+    dazzling: dazzlingEnriched,
   };
 
   await writeFile(outPath, stringifyPrettyJson(payload), "utf8");
   console.log(
-    `Wrote ${outPath} (${String(payload.standard.length)} standard, ${String(payload.event.length)} event, ${String(payload.basin.length)} basin).`,
+    `Wrote ${outPath} (${String(payload.standard.length)} standard, ${String(payload.event.length)} event, ${String(payload.basin.length)} basin, ${String(payload.dazzling.length)} dazzling).`,
   );
 }
 

@@ -1,6 +1,7 @@
 import { Chip } from "@mui/material";
 import {
   isBasinDexPokemon,
+  isDazzlingDexPokemon,
   isEventDexPokemon,
 } from "../../../services/pokemon";
 import { getPokemonDisplayName } from "../../../services/pokemon-localization";
@@ -14,9 +15,10 @@ interface PokemonChipProps {
 export function PokemonChip({ pokemon }: PokemonChipProps) {
   const isEvent = isEventDexPokemon(pokemon);
   const isBasin = isBasinDexPokemon(pokemon);
+  const isDazzling = isDazzlingDexPokemon(pokemon);
   const nameLanguage = useStore((state) => state.nameLanguage);
   const pokemonDisplayName = getPokemonDisplayName(pokemon, nameLanguage);
-  const marker = isEvent ? " ★" : isBasin ? " ◇" : "";
+  const marker = isEvent ? " ★" : isBasin ? " ◇" : isDazzling ? " ✦" : "";
 
   return (
     <Chip
@@ -30,12 +32,16 @@ export function PokemonChip({ pokemon }: PokemonChipProps) {
           ? "secondary.light"
           : isBasin
             ? "info.light"
-            : undefined,
+            : isDazzling
+              ? "warning.light"
+              : undefined,
         color: isEvent
           ? "secondary.dark"
           : isBasin
             ? "info.dark"
-            : undefined,
+            : isDazzling
+              ? "warning.dark"
+              : undefined,
       }}
     />
   );

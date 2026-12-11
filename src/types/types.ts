@@ -36,8 +36,8 @@ export interface SuggestedItem {
   pokemonCoverage: number;
 }
 
-/** Standard Pokopia dex vs. separate event / Basin (DLC) listings in data. */
-export type DexKind = "standard" | "event" | "basin";
+/** Standard Pokopia dex vs. separate event / Basin / Dazzling (DLC) listings in data. */
+export type DexKind = "standard" | "event" | "basin" | "dazzling";
 
 export interface PokemonLocalizedNames {
   de: string;

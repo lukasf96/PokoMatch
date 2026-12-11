@@ -14,12 +14,12 @@ import {
 } from "@mui/material";
 import { Link as RouterLink } from "react-router-dom";
 import { appRoutes } from "../../router/routes";
-import { BubblyBasinBanner } from "./BubblyBasinBanner";
+import { DazzlingDecorationsBanner } from "./DazzlingDecorationsBanner";
 
 export default function HomePage() {
   return (
     <>
-      <BubblyBasinBanner />
+      <DazzlingDecorationsBanner />
       <Container maxWidth="lg" sx={{ py: { xs: 3, sm: 5 } }}>
         <Stack spacing={3}>
           <Stack spacing={1}>

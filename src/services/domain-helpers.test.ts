@@ -11,10 +11,12 @@ import { getPokemonSpriteUrl } from "./pokemon-sprites";
 import {
   allPokemon,
   basinPokemon,
+  dazzlingPokemon,
   comparePokemonByDex,
   eventPokemon,
   habitablePokemon,
   isBasinDexPokemon,
+  isDazzlingDexPokemon,
   isEventDexPokemon,
   standardPokemon,
 } from "./pokemon";
@@ -84,10 +86,12 @@ describe("Pokemon catalog helpers", () => {
       ...standardPokemon,
       ...eventPokemon,
       ...basinPokemon,
+      ...dazzlingPokemon,
     ]);
     expect(standardPokemon.every(({ dexKind }) => dexKind === "standard")).toBe(true);
     expect(eventPokemon.every(isEventDexPokemon)).toBe(true);
     expect(basinPokemon.every(isBasinDexPokemon)).toBe(true);
+    expect(dazzlingPokemon.every(isDazzlingDexPokemon)).toBe(true);
     expect(habitablePokemon.every(({ isHabitable }) => isHabitable !== false)).toBe(true);
   });
 

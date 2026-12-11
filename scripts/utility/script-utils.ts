@@ -12,6 +12,7 @@ export const SEREBII_URLS = {
   availablePokemon: `${SEREBII_BASE}/pokemonpokopia/availablepokemon.shtml`,
   eventPokedex: `${SEREBII_BASE}/pokemonpokopia/eventpokedex.shtml`,
   basinPokedex: `${SEREBII_BASE}/pokemonpokopia/basinpokedex.shtml`,
+  dazzlingPokedex: `${SEREBII_BASE}/pokemonpokopia/dazzlingpokedex.shtml`,
   itemsOverview: `${SEREBII_BASE}/pokemonpokopia/items.shtml`,
   favoritesOverview: `${SEREBII_BASE}/pokemonpokopia/favorites.shtml`,
 } as const;

@@ -23,10 +23,15 @@ export const basinPokemon = withDexKind(
   rawData.basin as PokemonJson[],
   "basin",
 );
+export const dazzlingPokemon = withDexKind(
+  rawData.dazzling as PokemonJson[],
+  "dazzling",
+);
 export const allPokemon = [
   ...standardPokemon,
   ...eventPokemon,
   ...basinPokemon,
+  ...dazzlingPokemon,
 ];
 
 /** True when the species is listed under the event dex (see `eventPokemon`). */
@@ -37,6 +42,11 @@ export function isEventDexPokemon(pokemon: Pokemon): boolean {
 /** True when the species is listed under the Basin (DLC) dex (see `basinPokemon`). */
 export function isBasinDexPokemon(pokemon: Pokemon): boolean {
   return pokemon.dexKind === "basin";
+}
+
+/** True when the species is listed under the Dazzling Decorations (Expansion Pass) dex (see `dazzlingPokemon`). */
+export function isDazzlingDexPokemon(pokemon: Pokemon): boolean {
+  return pokemon.dexKind === "dazzling";
 }
 
 /** Lower national-style dex first; other dex strings use numeric-aware locale order; ties use `id`. */
@@ -61,8 +71,10 @@ export function comparePokemonByDex(a: Pokemon, b: Pokemon): number {
 const habitableStandardPokemon = standardPokemon.filter(isPokemonHabitable);
 const habitableEventPokemon = eventPokemon.filter(isPokemonHabitable);
 const habitableBasinPokemon = basinPokemon.filter(isPokemonHabitable);
+const habitableDazzlingPokemon = dazzlingPokemon.filter(isPokemonHabitable);
 export const habitablePokemon = [
   ...habitableStandardPokemon,
   ...habitableEventPokemon,
   ...habitableBasinPokemon,
+  ...habitableDazzlingPokemon,
 ];

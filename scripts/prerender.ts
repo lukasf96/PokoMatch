@@ -48,8 +48,9 @@ function pageHead(pathname: string, styles: string): string {
         featureList: [
           "Habitat roommate Match Maker",
           "Habitat and favorites Insights",
-          "Standard, Event, and Basin Pokédex tracking",
+          "Standard, Event, Basin, and Dazzling Pokédex tracking",
           "Bubbly Basin Expansion Pass support",
+          "Dazzling Decorations Expansion Pass support",
           "Local browser save, no account required",
         ],
         offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },

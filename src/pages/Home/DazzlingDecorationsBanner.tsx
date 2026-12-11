@@ -4,15 +4,18 @@ import { alpha } from "@mui/material/styles";
 import { Link as RouterLink } from "react-router-dom";
 import { appRoutes } from "../../router/routes";
 
-export function BubblyBasinBanner() {
+// Sampled from the Dazzling Decorations logo.
+const PINK = "#f768a6";
+const PINK_SOFT = "#f0a0c0";
+const YELLOW = "#fdeea8";
+
+export function DazzlingDecorationsBanner() {
   return (
     <Box
       component="aside"
-      aria-label="Bubbly Basin expansion support"
+      aria-label="Dazzling Decorations expansion support"
       sx={(theme) => {
         const isDark = theme.palette.mode === "dark";
-        const teal = theme.palette.secondary.main;
-        const cyan = theme.palette.info.main;
         return {
           width: "100%",
           borderBottom: 1,
@@ -20,15 +23,15 @@ export function BubblyBasinBanner() {
           backgroundImage: isDark
             ? `linear-gradient(
                 105deg,
-                ${alpha(cyan, 0.18)} 0%,
-                ${alpha(teal, 0.14)} 45%,
-                ${alpha(theme.palette.primary.main, 0.1)} 100%
+                ${alpha(PINK, 0.22)} 0%,
+                ${alpha(PINK_SOFT, 0.12)} 55%,
+                ${alpha(YELLOW, 0.12)} 100%
               )`
             : `linear-gradient(
                 105deg,
-                ${alpha(cyan, 0.12)} 0%,
-                ${alpha(teal, 0.1)} 50%,
-                ${alpha("#bae6fd", 0.35)} 100%
+                ${alpha(PINK_SOFT, 0.3)} 0%,
+                ${alpha(YELLOW, 0.4)} 55%,
+                ${alpha(PINK, 0.14)} 100%
               )`,
           backgroundColor: isDark
             ? alpha(theme.palette.background.paper, 0.65)
@@ -52,8 +55,8 @@ export function BubblyBasinBanner() {
           >
             <Box
               component="img"
-              src="/images/bubbly-basin-logo.webp"
-              alt="Bubbly Basin"
+              src="/images/dazzling-decorations-logo.webp"
+              alt="Dazzling Decorations"
               sx={{
                 height: { xs: 44, sm: 56, md: 64 },
                 width: "auto",
@@ -76,7 +79,7 @@ export function BubblyBasinBanner() {
                   lineHeight: 1.25,
                 }}
               >
-                Bubbly Basin - Expansion
+                Dazzling Decorations - Expansion
               </Typography>
               <Typography
                 variant="body2"
@@ -86,15 +89,15 @@ export function BubblyBasinBanner() {
                   maxWidth: 420,
                 }}
               >
-                PokoMatch has been updated for the Bubbly Basin expansion.
-                (Re-)Plan your habitats with all the new Pokémon!
+                PokoMatch has been updated for the Dazzling Decorations
+                expansion. (Re-)Plan your habitats with all the new Pokémon!
               </Typography>
             </Stack>
           </Stack>
 
           <Button
             component={RouterLink}
-            to={{ pathname: appRoutes.pokedex, hash: "basin" }}
+            to={{ pathname: appRoutes.pokedex, hash: "dazzling" }}
             variant="outlined"
             size="small"
             startIcon={<CatchingPokemonOutlinedIcon />}
@@ -103,28 +106,17 @@ export function BubblyBasinBanner() {
               return {
                 flexShrink: 0,
                 alignSelf: { xs: "stretch", sm: "center" },
-                borderColor: alpha(
-                  theme.palette.secondary.main,
-                  isDark ? 0.5 : 0.35,
-                ),
-                color: isDark
-                  ? theme.palette.secondary.light
-                  : theme.palette.secondary.dark,
-                bgcolor: alpha(
-                  theme.palette.secondary.main,
-                  isDark ? 0.12 : 0.08,
-                ),
+                borderColor: alpha(PINK, isDark ? 0.6 : 0.5),
+                color: isDark ? PINK_SOFT : "#c2306f",
+                bgcolor: alpha(PINK, isDark ? 0.14 : 0.1),
                 "&:hover": {
-                  borderColor: theme.palette.secondary.main,
-                  bgcolor: alpha(
-                    theme.palette.secondary.main,
-                    isDark ? 0.2 : 0.14,
-                  ),
+                  borderColor: PINK,
+                  bgcolor: alpha(PINK, isDark ? 0.24 : 0.18),
                 },
               };
             }}
           >
-            Open Basin Pokédex
+            Open Dazzling Pokédex
           </Button>
         </Stack>
       </Container>

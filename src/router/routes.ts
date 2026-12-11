@@ -26,9 +26,9 @@ export const appRouteDefinitions = {
   },
   pokedex: {
     path: "/pokedex",
-    title: "Pokédex | Standard, Event & Basin Dex for Pokopia — PokoMatch",
+    title: "Pokédex | Standard, Event, Basin & Dazzling Dex for Pokopia — PokoMatch",
     description:
-      "Browse and track Standard, Event, and Basin Pokémon in the Pokopia Pokédex.",
+      "Browse and track Standard, Event, Basin, and Dazzling Pokémon in the Pokopia Pokédex.",
   },
   habitatGuide: {
     path: "/pokopia-habitat-roommates",

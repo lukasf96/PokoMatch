@@ -38,6 +38,7 @@ import { habitatIcons } from "../../services/habitatColors";
 import {
   allPokemon,
   basinPokemon,
+  dazzlingPokemon,
   eventPokemon,
   standardPokemon,
 } from "../../services/pokemon";
@@ -45,22 +46,25 @@ import { useStore } from "../../store/store";
 import type { Habitat, Pokemon } from "../../types/types";
 
 type Filter = "all" | "unlocked" | "locked";
-type SectionKey = "standard" | "event" | "basin";
+type SectionKey = "standard" | "event" | "basin" | "dazzling";
 
 const SECTION_IDS: Record<SectionKey, string> = {
   standard: "standard",
   event: "event",
   basin: "basin",
+  dazzling: "dazzling",
 };
 
 const standardIds = standardPokemon.map((p) => p.id);
 const eventIds = eventPokemon.map((p) => p.id);
 const basinIds = basinPokemon.map((p) => p.id);
+const dazzlingIds = dazzlingPokemon.map((p) => p.id);
 
 const DEFAULT_EXPANDED: Record<SectionKey, boolean> = {
   standard: true,
   event: true,
   basin: true,
+  dazzling: true,
 };
 
 export default function PokedexPage() {
@@ -115,8 +119,11 @@ export default function PokedexPage() {
   const [deferredGridsReady, setDeferredGridsReady] = useState(false);
 
   const handleHashTarget = useCallback((id: string) => {
-    if (id !== SECTION_IDS.basin) return;
-    setExpanded((prev) => (prev.basin ? prev : { ...prev, basin: true }));
+    const key = (Object.keys(SECTION_IDS) as SectionKey[]).find(
+      (k) => SECTION_IDS[k] === id,
+    );
+    if (!key) return;
+    setExpanded((prev) => (prev[key] ? prev : { ...prev, [key]: true }));
   }, []);
 
   useScrollToHash({
@@ -158,6 +165,10 @@ export default function PokedexPage() {
   );
   const baseFilteredBasin = useMemo(
     () => filterList(basinPokemon),
+    [filterList],
+  );
+  const baseFilteredDazzling = useMemo(
+    () => filterList(dazzlingPokemon),
     [filterList],
   );
 
@@ -203,7 +214,7 @@ export default function PokedexPage() {
         variant="body2"
         sx={{ color: "text.secondary", mb: 2, maxWidth: 640 }}
       >
-        Browse Standard, Event, and Basin Pokédex entries for Pokémon Pokopia.
+        Browse Standard, Event, Basin, and Dazzling Pokédex entries for Pokémon Pokopia.
         Search, filter by habitat, and lock or unlock species so our Match-Maker
         only uses your available Pokémon.
       </Typography>
@@ -351,6 +362,7 @@ export default function PokedexPage() {
           baseFilteredStandard={baseFilteredStandard}
           baseFilteredEvent={baseFilteredEvent}
           baseFilteredBasin={baseFilteredBasin}
+          baseFilteredDazzling={baseFilteredDazzling}
           effectiveStatusFilter={effectiveStatusFilter}
           unlockedIds={unlockedIds}
         />
@@ -361,6 +373,7 @@ export default function PokedexPage() {
             baseFilteredStandard={baseFilteredStandard}
             baseFilteredEvent={baseFilteredEvent}
             baseFilteredBasin={baseFilteredBasin}
+            baseFilteredDazzling={baseFilteredDazzling}
             interactive
             onToggle={togglePokemon}
             unlockedIds={unlockedIds}
@@ -374,6 +387,7 @@ export default function PokedexPage() {
             baseFilteredStandard={baseFilteredStandard}
             baseFilteredEvent={baseFilteredEvent}
             baseFilteredBasin={baseFilteredBasin}
+            baseFilteredDazzling={baseFilteredDazzling}
             status={effectiveStatusFilter}
             interactive
             onToggle={togglePokemon}
@@ -396,6 +410,7 @@ function PokedexShowingCount({
   baseFilteredStandard,
   baseFilteredEvent,
   baseFilteredBasin,
+  baseFilteredDazzling,
   effectiveStatusFilter,
   unlockedIds,
 }: {
@@ -403,6 +418,7 @@ function PokedexShowingCount({
   baseFilteredStandard: Pokemon[];
   baseFilteredEvent: Pokemon[];
   baseFilteredBasin: Pokemon[];
+  baseFilteredDazzling: Pokemon[];
   effectiveStatusFilter: Filter;
   unlockedIds: Set<string>;
 }) {
@@ -410,7 +426,8 @@ function PokedexShowingCount({
     const n =
       baseFilteredStandard.length +
       baseFilteredEvent.length +
-      baseFilteredBasin.length;
+      baseFilteredBasin.length +
+      baseFilteredDazzling.length;
     return (
       <Typography
         variant="body2"
@@ -429,6 +446,7 @@ function PokedexShowingCount({
       baseFilteredStandard={baseFilteredStandard}
       baseFilteredEvent={baseFilteredEvent}
       baseFilteredBasin={baseFilteredBasin}
+      baseFilteredDazzling={baseFilteredDazzling}
       status={effectiveStatusFilter}
       unlockedIds={unlockedIds}
     />
@@ -440,6 +458,7 @@ function PokedexShowingCountWithStatus({
   baseFilteredStandard,
   baseFilteredEvent,
   baseFilteredBasin,
+  baseFilteredDazzling,
   status,
   unlockedIds,
 }: {
@@ -447,6 +466,7 @@ function PokedexShowingCountWithStatus({
   baseFilteredStandard: Pokemon[];
   baseFilteredEvent: Pokemon[];
   baseFilteredBasin: Pokemon[];
+  baseFilteredDazzling: Pokemon[];
   status: "unlocked" | "locked";
   unlockedIds: Set<string>;
 }) {
@@ -461,6 +481,10 @@ function PokedexShowingCountWithStatus({
     if (status === "unlocked" ? isUnlocked : !isUnlocked) showing += 1;
   }
   for (const p of baseFilteredBasin) {
+    const isUnlocked = unlockedIds.has(p.id);
+    if (status === "unlocked" ? isUnlocked : !isUnlocked) showing += 1;
+  }
+  for (const p of baseFilteredDazzling) {
     const isUnlocked = unlockedIds.has(p.id);
     if (status === "unlocked" ? isUnlocked : !isUnlocked) showing += 1;
   }
@@ -481,6 +505,7 @@ function PokedexSections({
   baseFilteredStandard,
   baseFilteredEvent,
   baseFilteredBasin,
+  baseFilteredDazzling,
   interactive,
   onToggle,
   unlockedIds,
@@ -492,6 +517,7 @@ function PokedexSections({
   baseFilteredStandard: Pokemon[];
   baseFilteredEvent: Pokemon[];
   baseFilteredBasin: Pokemon[];
+  baseFilteredDazzling: Pokemon[];
   interactive: boolean;
   onToggle: (id: string) => void;
   unlockedIds: Set<string>;
@@ -548,6 +574,21 @@ function PokedexSections({
         onUnlockSection={onUnlockSection}
         onLockSection={onLockSection}
       />
+
+      <PokedexSection
+        id={SECTION_IDS.dazzling}
+        title="Dazzling Pokédex"
+        subtitle={`${dazzlingPokemon.length} Pokémon`}
+        pokemon={baseFilteredDazzling}
+        sectionIds={dazzlingIds}
+        expanded={expanded.dazzling}
+        onExpandedChange={onExpandedChange("dazzling")}
+        interactive={interactive}
+        onToggle={onToggle}
+        unlockedIds={unlockedIds}
+        onUnlockSection={onUnlockSection}
+        onLockSection={onLockSection}
+      />
     </Stack>
   );
 }
@@ -556,6 +597,7 @@ function PokedexSectionsStatusFiltered({
   baseFilteredStandard,
   baseFilteredEvent,
   baseFilteredBasin,
+  baseFilteredDazzling,
   status,
   interactive,
   onToggle,
@@ -568,6 +610,7 @@ function PokedexSectionsStatusFiltered({
   baseFilteredStandard: Pokemon[];
   baseFilteredEvent: Pokemon[];
   baseFilteredBasin: Pokemon[];
+  baseFilteredDazzling: Pokemon[];
   status: "unlocked" | "locked";
   interactive: boolean;
   onToggle: (id: string) => void;
@@ -615,12 +658,25 @@ function PokedexSectionsStatusFiltered({
 
     return result;
   }, [baseFilteredBasin, status, unlockedIds]);
+  const filteredDazzling = useMemo(() => {
+    const result: Pokemon[] = [];
+
+    for (const p of baseFilteredDazzling) {
+      const isUnlocked = unlockedIds.has(p.id);
+      if (status === "unlocked" ? isUnlocked : !isUnlocked) {
+        result.push(p);
+      }
+    }
+
+    return result;
+  }, [baseFilteredDazzling, status, unlockedIds]);
 
   return (
     <PokedexSections
       baseFilteredStandard={filteredStandard}
       baseFilteredEvent={filteredEvent}
       baseFilteredBasin={filteredBasin}
+      baseFilteredDazzling={filteredDazzling}
       interactive={interactive}
       onToggle={onToggle}
       unlockedIds={unlockedIds}
