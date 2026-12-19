@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:12:52.028Z",
+  "generatedAt": "2026-12-19T14:22:44.168Z",
   "items": [
     {
       "id": "honey",
@@ -417,6 +417,13 @@
     {
       "id": "prism-scale-outdoors",
       "name": "Prism scale (outdoors)",
+      "category": "Materials",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "smearguru-s-signature-jam",
+      "name": "Smearguru's signature jam",
       "category": "Materials",
       "tag": "",
       "favoriteCategories": []
@@ -2229,14 +2236,13 @@
       "name": "Industrial shelf",
       "category": "Furniture",
       "tag": "",
-      "favoriteCategories": ["Blocky stuff", "Metal stuff"]
-    },
-    {
-      "id": "simple-curtain-rod",
-      "name": "Simple curtain (rod)",
-      "category": "Furniture",
-      "tag": "",
-      "favoriteCategories": ["Fabric", "Soft stuff"]
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Hard stuff",
+        "Metal stuff",
+        "Soft stuff",
+        "Wooden stuff"
+      ]
     },
     {
       "id": "accessory-case",
@@ -2247,7 +2253,8 @@
         "Blocky stuff",
         "Containers",
         "Cute stuff",
-        "Luxury"
+        "Luxury",
+        "Wooden stuff"
       ]
     },
     {
@@ -2255,7 +2262,13 @@
       "name": "Sweet table",
       "category": "Furniture",
       "tag": "Toy",
-      "favoriteCategories": ["Cute stuff", "Looks like food", "Round stuff"]
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Looks like food",
+        "Round stuff",
+        "Soft stuff"
+      ]
     },
     {
       "id": "wall-mounted-shelf",
@@ -2269,7 +2282,7 @@
       "name": "Accessory display",
       "category": "Furniture",
       "tag": "",
-      "favoriteCategories": ["Blocky stuff", "Metal stuff"]
+      "favoriteCategories": ["Blocky stuff", "Metal stuff", "Wooden stuff"]
     },
     {
       "id": "sweet-seat",
@@ -2277,6 +2290,7 @@
       "category": "Furniture",
       "tag": "Relaxation",
       "favoriteCategories": [
+        "Colorful stuff",
         "Cute stuff",
         "Looks like food",
         "Round stuff",
@@ -2289,6 +2303,7 @@
       "category": "Furniture",
       "tag": "Relaxation",
       "favoriteCategories": [
+        "Colorful stuff",
         "Cute stuff",
         "Group Activities",
         "Looks like food",
@@ -2300,7 +2315,7 @@
       "name": "Futon",
       "category": "Furniture",
       "tag": "Relaxation",
-      "favoriteCategories": ["Blocky stuff", "Fabric"]
+      "favoriteCategories": ["Blocky stuff", "Fabric", "Soft stuff"]
     },
     {
       "id": "sweet-bed",
@@ -2308,6 +2323,7 @@
       "category": "Furniture",
       "tag": "Relaxation",
       "favoriteCategories": [
+        "Colorful stuff",
         "Cute stuff",
         "Group Activities",
         "Looks like food",
@@ -2320,7 +2336,14 @@
       "name": "Fitting room",
       "category": "Furniture",
       "tag": "Decoration",
-      "favoriteCategories": ["Fabric", "Slender objects", "Strange stuff"]
+      "favoriteCategories": [
+        "Containers",
+        "Fabric",
+        "Luxury",
+        "Slender objects",
+        "Strange stuff",
+        "Wooden stuff"
+      ]
     },
     {
       "id": "wooden-plate",
@@ -3622,7 +3645,8 @@
         "Colorful stuff",
         "Metal stuff",
         "Ocean vibes",
-        "Round stuff"
+        "Round stuff",
+        "Spinning stuff"
       ]
     },
     {
@@ -4677,11 +4701,15 @@
       "category": "Misc.",
       "tag": "Decoration",
       "favoriteCategories": [
-        "Lots of fire",
+        "Cute stuff",
+        "Hard stuff",
+        "Lots of dirt",
         "Lots of nature",
         "Lots of water",
         "Pretty flowers",
-        "Stone stuff"
+        "Slender objects",
+        "Stone stuff",
+        "Watching stuff"
       ]
     },
     {
@@ -4689,7 +4717,14 @@
       "name": "Wall photo display",
       "category": "Misc.",
       "tag": "",
-      "favoriteCategories": ["Group Activities"]
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Group Activities",
+        "Lots of nature",
+        "Ocean vibes",
+        "Shiny stuff",
+        "Watching stuff"
+      ]
     },
     {
       "id": "shirt-stack",
@@ -4700,7 +4735,8 @@
         "Blocky stuff",
         "Cleanliness",
         "Cute stuff",
-        "Fabric"
+        "Fabric",
+        "Gatherings"
       ]
     },
     {
@@ -4708,7 +4744,14 @@
       "name": "Clothing rack",
       "category": "Misc.",
       "tag": "Decoration",
-      "favoriteCategories": ["Fabric"]
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Fabric",
+        "Gatherings",
+        "Metal stuff",
+        "Slender objects",
+        "Wobbly stuff"
+      ]
     },
     {
       "id": "huge-wall-monitor",
@@ -4717,8 +4760,11 @@
       "tag": "Toy",
       "favoriteCategories": [
         "Blocky stuff",
+        "Electronics",
         "Glass stuff",
         "Group Activities",
+        "Noisy stuff",
+        "Shiny stuff",
         "Watching stuff"
       ]
     },
@@ -4729,8 +4775,11 @@
       "tag": "Toy",
       "favoriteCategories": [
         "Blocky stuff",
+        "Electronics",
         "Glass stuff",
         "Group Activities",
+        "Noisy stuff",
+        "Shiny stuff",
         "Watching stuff"
       ]
     },
@@ -4741,8 +4790,10 @@
       "tag": "Toy",
       "favoriteCategories": [
         "Blocky stuff",
+        "Electronics",
         "Glass stuff",
         "Group Activities",
+        "Shiny stuff",
         "Watching stuff"
       ]
     },
@@ -4755,6 +4806,7 @@
         "Colorful stuff",
         "Noisy stuff",
         "Play spaces",
+        "Round stuff",
         "Slender objects"
       ]
     },
@@ -4765,9 +4817,11 @@
       "tag": "Toy",
       "favoriteCategories": [
         "Blocky stuff",
+        "Colorful stuff",
         "Fabric",
         "Play spaces",
-        "Soft stuff"
+        "Soft stuff",
+        "Spinning stuff"
       ]
     },
     {
@@ -4775,7 +4829,14 @@
       "name": "Poke Toy",
       "category": "Misc.",
       "tag": "Toy",
-      "favoriteCategories": ["Cute stuff", "Fabric", "Slender objects"]
+      "favoriteCategories": [
+        "Cute stuff",
+        "Fabric",
+        "Metal stuff",
+        "Noisy stuff",
+        "Slender objects",
+        "Wobbly stuff"
+      ]
     },
     {
       "id": "toy-train-set",
@@ -4785,6 +4846,7 @@
       "favoriteCategories": [
         "Blocky stuff",
         "Colorful stuff",
+        "Cute stuff",
         "Group Activities",
         "Play spaces",
         "Slender objects"
@@ -4803,9 +4865,12 @@
       "category": "Misc.",
       "tag": "Toy",
       "favoriteCategories": [
+        "Colorful stuff",
         "Cute stuff",
+        "Gatherings",
         "Group Activities",
         "Play spaces",
+        "Round stuff",
         "Wobbly stuff"
       ]
     },
@@ -4816,8 +4881,12 @@
       "tag": "Toy",
       "favoriteCategories": [
         "Blocky stuff",
+        "Colorful stuff",
+        "Containers",
         "Group Activities",
         "Lots of fire",
+        "Metal stuff",
+        "Shiny stuff",
         "Strange stuff"
       ]
     },
@@ -4826,7 +4895,14 @@
       "name": "Smoke machine",
       "category": "Misc.",
       "tag": "Toy",
-      "favoriteCategories": ["Lots of fire", "Strange stuff"]
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Hard stuff",
+        "Lots of fire",
+        "Metal stuff",
+        "Noisy stuff",
+        "Strange stuff"
+      ]
     },
     {
       "id": "poliwag-incense",
@@ -4836,7 +4912,9 @@
       "favoriteCategories": [
         "Lots of water",
         "Metal stuff",
+        "Ocean vibes",
         "Round stuff",
+        "Spinning stuff",
         "Strange stuff"
       ]
     },
@@ -4846,8 +4924,10 @@
       "category": "Misc.",
       "tag": "Toy",
       "favoriteCategories": [
+        "Containers",
         "Glass stuff",
         "Lots of water",
+        "Ocean vibes",
         "Watching stuff",
         "Wobbly stuff"
       ]
@@ -4857,7 +4937,7 @@
       "name": "Paper-chain wall decoration",
       "category": "Misc.",
       "tag": "Decoration",
-      "favoriteCategories": ["Soft stuff"]
+      "favoriteCategories": ["Colorful stuff", "Gatherings", "Round stuff"]
     },
     {
       "id": "school-handbag",
@@ -4867,8 +4947,10 @@
       "favoriteCategories": [
         "Blocky stuff",
         "Containers",
+        "Cute stuff",
         "Fabric",
-        "Group Activities"
+        "Group Activities",
+        "Shiny stuff"
       ]
     },
     {
@@ -4888,15 +4970,22 @@
       "id": "special-platter",
       "name": "Special platter",
       "category": "Misc.",
-      "tag": "",
+      "tag": "Decoration",
       "favoriteCategories": ["Looks like food", "Luxury"]
     },
     {
       "id": "decorated-tree",
       "name": "Decorated tree",
       "category": "Misc.",
-      "tag": "",
-      "favoriteCategories": ["Glass stuff", "Luxury", "Shiny stuff"]
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Glass stuff",
+        "Luxury",
+        "Shiny stuff",
+        "Watching stuff"
+      ]
     },
     {
       "id": "presents",
@@ -4905,8 +4994,12 @@
       "tag": "Toy",
       "favoriteCategories": [
         "Blocky stuff",
+        "Colorful stuff",
         "Containers",
+        "Gatherings",
         "Luxury",
+        "Round stuff",
+        "Symbols",
         "Wobbly stuff"
       ]
     },
@@ -4914,31 +5007,44 @@
       "id": "jukebox",
       "name": "Jukebox",
       "category": "Misc.",
-      "tag": "",
-      "favoriteCategories": ["Containers", "Group Activities", "Noisy stuff"]
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Containers",
+        "Electronics",
+        "Gatherings",
+        "Group Activities",
+        "Lots of fire",
+        "Metal stuff",
+        "Noisy stuff",
+        "Shiny stuff"
+      ]
     },
     {
       "id": "stocking",
       "name": "Stocking",
       "category": "Misc.",
-      "tag": "",
+      "tag": "Stocking",
       "favoriteCategories": [
+        "Colorful stuff",
         "Containers",
         "Lots of dirt",
         "Slender objects",
-        "Soft stuff"
+        "Soft stuff",
+        "Wobbly stuff"
       ]
     },
     {
       "id": "delibird-clock",
       "name": "Delibird clock",
       "category": "Misc.",
-      "tag": "",
+      "tag": "Toy",
       "favoriteCategories": [
         "Blocky stuff",
+        "Colorful stuff",
         "Noisy stuff",
         "Slender objects",
         "Strange stuff",
+        "Symbols",
         "Watching stuff"
       ]
     },
@@ -4946,8 +5052,16 @@
       "id": "festive-wall-decoration",
       "name": "Festive wall decoration",
       "category": "Misc.",
-      "tag": "",
-      "favoriteCategories": ["Cute stuff", "Watching stuff"]
+      "tag": "Decoration",
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Electronics",
+        "Lots of nature",
+        "Luxury",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
     },
     {
       "id": "campfire",
@@ -5886,7 +6000,11 @@
       "category": "Outdoor",
       "tag": "Toy",
       "favoriteCategories": [
+        "Blocky stuff",
+        "Gatherings",
         "Group Activities",
+        "Hard stuff",
+        "Play spaces",
         "Rides",
         "Slender objects",
         "Wobbly stuff",
@@ -5912,7 +6030,15 @@
       "name": "Super spectacular balloons",
       "category": "Outdoor",
       "tag": "Toy",
-      "favoriteCategories": ["Group Activities", "Soft stuff", "Watching stuff"]
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Gatherings",
+        "Group Activities",
+        "Round stuff",
+        "Soft stuff",
+        "Symbols"
+      ]
     },
     {
       "id": "big-photo-cutout-board",
@@ -5920,9 +6046,14 @@
       "category": "Outdoor",
       "tag": "Toy",
       "favoriteCategories": [
+        "Colorful stuff",
+        "Cute stuff",
         "Group Activities",
+        "Play spaces",
         "Slender objects",
-        "Watching stuff"
+        "Symbols",
+        "Watching stuff",
+        "Wooden stuff"
       ]
     },
     {
@@ -5930,25 +6061,46 @@
       "name": "Luminous heart",
       "category": "Outdoor",
       "tag": "Toy",
-      "favoriteCategories": ["Glass stuff", "Luxury"]
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Luxury",
+        "Metal stuff",
+        "Play spaces",
+        "Shiny stuff",
+        "Symbols"
+      ]
     },
     {
       "id": "ornamental-stantler",
-      "name": "Ornamental stantler",
+      "name": "Ornamental Stantler",
       "category": "Outdoor",
-      "tag": "",
-      "favoriteCategories": ["Glass stuff", "Play spaces", "Watching stuff"]
+      "tag": "Toy",
+      "favoriteCategories": [
+        "Electronics",
+        "Glass stuff",
+        "Noisy stuff",
+        "Play spaces",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "sleigh",
       "name": "Sleigh",
       "category": "Outdoor",
-      "tag": "",
+      "tag": "Relaxation",
       "favoriteCategories": [
+        "Colorful stuff",
         "Cute stuff",
+        "Fabric",
         "Group Activities",
+        "Luxury",
         "Play spaces",
         "Rides",
+        "Soft stuff",
         "Watching stuff"
       ]
     },
@@ -5958,10 +6110,14 @@
       "category": "Outdoor",
       "tag": "",
       "favoriteCategories": [
+        "Lots of water",
         "Metal stuff",
         "Noisy stuff",
+        "Round stuff",
+        "Shiny stuff",
         "Spinning stuff",
-        "Strange stuff"
+        "Strange stuff",
+        "Symbols"
       ]
     },
     {
@@ -6932,39 +7088,52 @@
       "name": "Sweet light",
       "category": "Utilities",
       "tag": "Decoration",
-      "favoriteCategories": ["Glass stuff", "Looks like food"]
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Looks like food",
+        "Round stuff"
+      ]
     },
     {
       "id": "studio-light-lamp",
       "name": "Studio light (lamp)",
       "category": "Utilities",
       "tag": "Decoration",
-      "favoriteCategories": ["Blocky stuff", "Glass stuff", "Metal stuff"]
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Electronics",
+        "Glass stuff",
+        "Hard stuff",
+        "Metal stuff"
+      ]
     },
     {
       "id": "studio-light-pole",
       "name": "Studio light (pole)",
       "category": "Utilities",
       "tag": "",
-      "favoriteCategories": ["Metal stuff", "Slender objects"]
+      "favoriteCategories": ["Hard stuff", "Metal stuff", "Slender objects"]
     },
     {
       "id": "studio-light-tripod",
       "name": "Studio light (tripod)",
       "category": "Utilities",
       "tag": "",
-      "favoriteCategories": ["Metal stuff"]
+      "favoriteCategories": ["Hard stuff", "Metal stuff", "Slender objects"]
     },
     {
       "id": "leppa-seeds",
-      "name": "Leppa Seeds",
+      "name": "Leppa seeds",
       "category": "Nature",
       "tag": "",
       "favoriteCategories": []
     },
     {
       "id": "chesto-seeds",
-      "name": "Chesto Seeds",
+      "name": "Chesto seeds",
       "category": "Nature",
       "tag": "",
       "favoriteCategories": []
@@ -6978,14 +7147,14 @@
     },
     {
       "id": "aspear-seeds",
-      "name": "Aspear Seeds",
+      "name": "Aspear seeds",
       "category": "Nature",
       "tag": "",
       "favoriteCategories": []
     },
     {
       "id": "pecha-seeds",
-      "name": "Pecha Seeds",
+      "name": "Pecha seeds",
       "category": "Nature",
       "tag": "",
       "favoriteCategories": []
@@ -8836,35 +9005,70 @@
       "name": "Lovely flowers",
       "category": "Nature",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
     },
     {
       "id": "lovely-flowers-pink",
       "name": "Lovely flowers (pink)",
       "category": "Nature",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
     },
     {
       "id": "lovely-flowers-white",
       "name": "Lovely flowers (white)",
       "category": "Nature",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
     },
     {
       "id": "lovely-flowers-blue",
       "name": "Lovely flowers (blue)",
       "category": "Nature",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
     },
     {
       "id": "lovely-flowers-purple",
       "name": "Lovely flowers (purple)",
       "category": "Nature",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
     },
     {
       "id": "wooden-steps",
@@ -10034,6 +10238,13 @@
       "category": "Buildings",
       "tag": "",
       "favoriteCategories": []
+    },
+    {
+      "id": "simple-curtain-rod",
+      "name": "Simple curtain (rod)",
+      "category": "Buildings",
+      "tag": "",
+      "favoriteCategories": ["Fabric", "Soft stuff", "Wobbly stuff"]
     },
     {
       "id": "big-curtain-left",
@@ -13666,252 +13877,388 @@
       "name": "Small narrow rug",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Blocky stuff", "Fabric", "Soft stuff"]
     },
     {
       "id": "pok-ball-doormat",
       "name": "Poké Ball Doormat",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Cute stuff", "Fabric", "Soft stuff"]
     },
     {
       "id": "small-round-rug",
       "name": "Small round rug",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Fabric", "Round stuff", "Soft stuff"]
     },
     {
       "id": "small-square-rug",
       "name": "Small square rug",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Blocky stuff", "Fabric", "Soft stuff"]
     },
     {
       "id": "ditto-rug",
       "name": "Ditto rug",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Cute stuff", "Fabric", "Soft stuff"]
     },
     {
       "id": "slowpoke-rug",
       "name": "Slowpoke rug",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Cute stuff", "Fabric", "Soft stuff"]
     },
     {
       "id": "charizard-rug",
       "name": "Charizard rug",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
     },
     {
       "id": "oblong-rug",
       "name": "Oblong rug",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Blocky stuff", "Fabric", "Soft stuff"]
     },
     {
       "id": "ratan-rug",
       "name": "Ratan rug",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Blocky stuff", "Fabric", "Soft stuff"]
     },
     {
       "id": "large-round-rug",
       "name": "Large round rug",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Fabric"]
     },
     {
       "id": "lace-rug",
       "name": "Lace rug",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Fabric", "Luxury", "Round stuff", "Soft stuff"]
     },
     {
       "id": "pok-ball-mat",
       "name": "Poké Ball Mat",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Cute stuff",
+        "Fabric",
+        "Round stuff",
+        "Soft stuff"
+      ]
     },
     {
       "id": "large-narrow-rug",
       "name": "Large narrow rug",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Blocky stuff", "Fabric", "Soft stuff"]
     },
     {
       "id": "large-square-rug",
       "name": "Large square rug",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Blocky stuff", "Fabric", "Soft stuff"]
     },
     {
       "id": "soft-mat",
       "name": "Soft mat",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Blocky stuff", "Fabric", "Soft stuff"]
     },
     {
       "id": "balloon-poster",
       "name": "Balloon Poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Spooky stuff",
+        "Watching stuff"
+      ]
     },
     {
       "id": "moonlight-poster",
       "name": "Moonlight Poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "dance-poster",
       "name": "Dance poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Exercise",
+        "Group Activities",
+        "Luxury",
+        "Strange stuff",
+        "Watching stuff"
+      ]
     },
     {
       "id": "oil-painting-poster",
       "name": "Oil painting poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Looks like food",
+        "Lots of nature",
+        "Watching stuff"
+      ]
     },
     {
       "id": "sunny-poster",
       "name": "Sunny Poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Round stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "ice-cream-poster",
       "name": "Ice cream poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Letters and words",
+        "Looks like food",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "windmill-poster",
       "name": "Windmill poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
     },
     {
       "id": "townscape-poster",
       "name": "Townscape poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Blocky stuff", "Colorful stuff", "Watching stuff"]
     },
     {
       "id": "mountain-poster",
       "name": "Mountain poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Blocky stuff", "Lots of nature", "Watching stuff"]
     },
     {
       "id": "acrylic-poster",
       "name": "Acrylic poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Luxury",
+        "Strange stuff",
+        "Watching stuff"
+      ]
     },
     {
       "id": "watercolor-poster",
       "name": "Watercolor poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Luxury",
+        "Round stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
     },
     {
       "id": "passionate-poster",
       "name": "Passionate poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Letters and words",
+        "Watching stuff"
+      ]
     },
     {
       "id": "speedy-poster",
       "name": "Speedy poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Letters and words",
+        "Watching stuff"
+      ]
     },
     {
       "id": "growth-poster",
       "name": "Growth poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Letters and words",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
     },
     {
       "id": "drink-poster",
       "name": "Drink poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Letters and words",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "food-poster",
       "name": "Food poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Letters and words",
+        "Looks like food",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "technology-poster",
       "name": "Technology poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Letters and words",
+        "Watching stuff"
+      ]
     },
     {
       "id": "golden-poster",
       "name": "Golden poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Letters and words",
+        "Luxury",
+        "Nice breezes",
+        "Ocean vibes",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "ocean-poster",
       "name": "Ocean poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Group Activities",
+        "Ocean vibes",
+        "Watching stuff"
+      ]
     },
     {
       "id": "meadow-poster",
       "name": "Meadow poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
     },
     {
       "id": "ninja-poster",
       "name": "Ninja poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Luxury",
+        "Strange stuff",
+        "Watching stuff"
+      ]
     },
     {
       "id": "town-map",
@@ -14419,7 +14766,14 @@
       "name": "Diploma",
       "category": "Other",
       "tag": "Decoration",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Letters and words",
+        "Luxury",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "dynamic-ditto-print-wallpaper",
@@ -14433,7 +14787,11 @@
       "name": "Picnic blanket",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Group Activities",
+        "Looks like food"
+      ]
     },
     {
       "id": "jump-rope-trophy",
@@ -14683,14 +15041,14 @@
       "name": "Large lost sunken relic",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Garbage", "Strange stuff"]
     },
     {
       "id": "the-sea",
       "name": "The Sea",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Round stuff"]
     },
     {
       "id": "violet-city",
@@ -14760,105 +15118,203 @@
       "name": "Swampert squad rug",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": ["Round stuff"]
+      "favoriteCategories": ["Blocky stuff", "Cute stuff", "Ocean vibes"]
     },
     {
       "id": "ocean-pals-rug",
       "name": "Ocean pals rug",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Cute stuff",
+        "Ocean vibes",
+        "Round stuff"
+      ]
     },
     {
       "id": "wig-wug-rug",
       "name": "Wig-Wug rug",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Cute stuff",
+        "Ocean vibes",
+        "Round stuff"
+      ]
     },
     {
       "id": "battle-poster",
       "name": "Battle poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Exercise",
+        "Letters and words",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "thunder-wave-poster",
       "name": "Thunder Wave poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Letters and words",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "beach-poster",
       "name": "Beach poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Ocean vibes",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "surprise-poster",
       "name": "Surprise poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Letters and words",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "security-poster",
       "name": "Security poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Letters and words",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "safari-poster",
       "name": "Safari poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Letters and words",
+        "Lots of nature",
+        "Pretty flowers",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "sunset-poster",
       "name": "Sunset poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Letters and words",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "wild-poster",
       "name": "Wild poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Letters and words",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "fighting-poster",
       "name": "Fighting poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Exercise",
+        "Letters and words",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "raging-sea-poster",
       "name": "Raging sea poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Ocean vibes",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "roaring-flame-poster",
       "name": "Roaring flame poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "bike-poster",
       "name": "Bike poster",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Exercise",
+        "Letters and words",
+        "Lots of nature",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "pastel-heart-print-wallpaper",
@@ -14921,140 +15377,207 @@
       "name": "Large lost stylish relic",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Garbage", "Strange stuff"]
     },
     {
       "id": "slateport-city",
       "name": "Slateport City",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Round stuff"]
     },
     {
       "id": "hearthome-city-day",
       "name": "Hearthome City (Day)",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Round stuff"]
     },
     {
       "id": "contest-hall",
       "name": "Contest Hall",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Round stuff"]
     },
     {
       "id": "filming-underway-at-pok-star-studios",
       "name": "Filming Underway at Pokéstar Studios",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Round stuff"]
     },
     {
       "id": "coiffure-clips",
       "name": "Coiffure Clips",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": []
+      "favoriteCategories": ["Round stuff"]
     },
     {
       "id": "heart-sticker",
       "name": "Heart sticker",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": ["Cute stuff", "Symbols"]
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "star-sticker",
       "name": "Star sticker",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": ["Symbols"]
+      "favoriteCategories": [
+        "Cute stuff",
+        "Shiny stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "sparkle-sticker",
       "name": "Sparkle sticker",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": ["Symbols"]
+      "favoriteCategories": [
+        "Cute stuff",
+        "Shiny stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "flower-sticker",
       "name": "Flower sticker",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": ["Pretty flowers", "Symbols"]
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Lots of nature",
+        "Pretty flowers",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "exclamation-mark-sticker",
       "name": "Exclamation mark sticker",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": ["Symbols"]
+      "favoriteCategories": ["Letters and words", "Watching stuff"]
     },
     {
       "id": "question-mark-sticker",
       "name": "Question mark sticker",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": ["Symbols"]
+      "favoriteCategories": [
+        "Letters and words",
+        "Strange stuff",
+        "Watching stuff"
+      ]
     },
     {
       "id": "porygon-sticker",
       "name": "Porygon sticker",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": ["Symbols"]
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "psyduck-sticker",
       "name": "Psyduck sticker",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": ["Ocean vibes", "Symbols"]
+      "favoriteCategories": [
+        "Cute stuff",
+        "Ocean vibes",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "slowpoke-sticker",
       "name": "Slowpoke sticker",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": ["Ocean vibes", "Spooky stuff", "Symbols"]
+      "favoriteCategories": [
+        "Cute stuff",
+        "Ocean vibes",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "meowth-sticker",
       "name": "Meowth sticker",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": ["Spooky stuff", "Symbols"]
+      "favoriteCategories": [
+        "Cute stuff",
+        "Shiny stuff",
+        "Spooky stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "drifloon-sticker",
       "name": "Drifloon sticker",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": ["Symbols"]
+      "favoriteCategories": [
+        "Cute stuff",
+        "Spooky stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "pikachu-sticker",
       "name": "Pikachu sticker",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": ["Symbols"]
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "gengar-sticker",
       "name": "Gengar sticker",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": ["Spooky stuff", "Symbols"]
+      "favoriteCategories": [
+        "Cute stuff",
+        "Spooky stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "hyper-beam-sticker",
       "name": "Hyper Beam sticker",
       "category": "Other",
       "tag": "",
-      "favoriteCategories": ["Symbols"]
+      "favoriteCategories": [
+        "Colorful stuff",
+        "Shiny stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
     },
     {
       "id": "position-marker",
@@ -15066,6 +15589,13 @@
     {
       "id": "position-marker-large",
       "name": "Position marker (large)",
+      "category": "Other",
+      "tag": "",
+      "favoriteCategories": []
+    },
+    {
+      "id": "snowflake-party-cooking-pot",
+      "name": "Snowflake party cooking pot",
       "category": "Other",
       "tag": "",
       "favoriteCategories": []
