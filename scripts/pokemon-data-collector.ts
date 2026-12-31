@@ -268,8 +268,7 @@ function toPokemonEntries(
       row.favoritesRaw,
     );
 
-    const isHabitable =
-      id === "041a" || id === "297" || id === "298" ? false : undefined;
+    const isHabitable = id === "297" || id === "298" ? false : undefined;
 
     out.push({
       id,
