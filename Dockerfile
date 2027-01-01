@@ -1,9 +1,9 @@
-FROM node:26.15.0-alpine3.25 AS build
+FROM node:26.15.1-alpine3.25 AS build
 
 WORKDIR /app
 
 # Node 25+ no longer bundles corepack; pin pnpm to match pnpm-lock.yaml.
-RUN npm install -g pnpm@12.29.0
+RUN npm install -g pnpm@12.31.0
 
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 RUN pnpm install --frozen-lockfile
